@@ -3346,7 +3346,6 @@ function App() {
             type="button"
           >
             <span aria-hidden="true" className="cart-emoji">🛒</span>
-            <strong>{cartCount}</strong>
           </button>
         </div>
 
