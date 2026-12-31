@@ -7888,16 +7888,3 @@ button.film-play-badge {
   font-size: 36px;
   line-height: 1;
 }
-
-.cart-emoji-button strong {
-  position: absolute;
-  top: 45%;
-  left: 46%;
-  color: #2f3a40;
-  font-size: 17px;
-  font-weight: 800;
-  line-height: 1;
-  -webkit-text-stroke: 4px #fffaf2;
-  paint-order: stroke fill;
-  transform: translate(-50%, -50%);
-}
