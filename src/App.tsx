@@ -3339,13 +3339,26 @@ function App() {
           </button>
           <button
             aria-label={`Open cart, ${cartCount} item${cartCount === 1 ? '' : 's'}`}
-            className="cart-emoji-button"
+            className="beach-cart-button"
             onClick={() => setCartOpen(true)}
             ref={cartButtonRef}
             title="Open cart"
             type="button"
           >
-            <span aria-hidden="true" className="cart-emoji">🛒</span>
+            <svg aria-hidden="true" className="beach-cart" focusable="false" viewBox="0 0 64 60">
+              {/* Treasures peeking out of the basket */}
+              <path d="M17 21L9.5 12a3.6 3.6 0 0 1 4-5 4 4 0 0 1 6-3 4 4 0 0 1 6 0 4 4 0 0 1 6 3 3.6 3.6 0 0 1 4 5L28 21z" fill="#ffc2b5" stroke="#fffaf2" strokeWidth="2" strokeLinejoin="round" />
+              <path d="M22.5 20V8M20 20l-5-10M25 20l5-10" fill="none" stroke="#ee9283" strokeWidth="1.6" strokeLinecap="round" />
+              <path d="M41 6l2.5 5.3 5.8.7-4.3 4 1.2 5.8H35.8L37 16l-4.3-4 5.8-.7z" fill="#ffd98a" stroke="#fffaf2" strokeWidth="2" strokeLinejoin="round" />
+              {/* Basket of sea water */}
+              <path d="M6 20h46l-5 23H11z" fill="#c9f0ea" />
+              <path d="M7.3 26q4.5-4 9 0t9 0 9 0 9 0 7.4-1L47 43H11z" fill="#7fd3cd" />
+              <path d="M6 20h46l-5 23H11z" fill="none" stroke="#fffaf2" strokeWidth="3" strokeLinejoin="round" />
+              {/* Handle and frame */}
+              <path d="M52 20l3-11h6M47 43l1 6H13" fill="none" stroke="#fffaf2" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="17" cy="54" r="4" fill="#ff9d8a" stroke="#fffaf2" strokeWidth="2" />
+              <circle cx="43" cy="54" r="4" fill="#ff9d8a" stroke="#fffaf2" strokeWidth="2" />
+            </svg>
             <strong>{cartCount}</strong>
           </button>
         </div>

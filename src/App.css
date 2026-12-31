@@ -7867,11 +7867,11 @@ button.film-play-badge {
   }
 }
 
-.cart-emoji-button {
+.beach-cart-button {
   position: relative;
   display: inline-grid;
-  min-width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 52px;
   place-items: center;
   padding: 0;
   border: 0;
@@ -7880,24 +7880,24 @@ button.film-play-badge {
   transition: transform 160ms ease;
 }
 
-.cart-emoji-button:hover {
-  transform: scale(1.08);
+.beach-cart-button:hover {
+  transform: rotate(-4deg) scale(1.06);
 }
 
-.cart-emoji {
-  font-size: 36px;
-  line-height: 1;
+.beach-cart {
+  display: block;
+  width: 54px;
+  height: auto;
 }
 
-.cart-emoji-button strong {
+.beach-cart-button strong {
   position: absolute;
-  top: 45%;
+  top: 54%;
   left: 46%;
-  color: #2f3a40;
-  font-size: 17px;
+  color: #234f5a;
+  font-family: var(--rounded);
+  font-size: 16px;
   font-weight: 800;
   line-height: 1;
-  -webkit-text-stroke: 4px #fffaf2;
-  paint-order: stroke fill;
   transform: translate(-50%, -50%);
 }
