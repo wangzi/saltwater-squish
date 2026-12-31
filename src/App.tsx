@@ -17,6 +17,7 @@ import {
   RotateCcw,
   Shell,
   ShoppingBag,
+  ShoppingCart,
   ShieldCheck,
   Sparkles,
   Trash2,
@@ -3345,7 +3346,7 @@ function App() {
             title="Open cart"
             type="button"
           >
-            <ShoppingBag size={18} />
+            <ShoppingCart size={18} />
             <span>Cart</span>
             <strong>{cartCount}</strong>
           </button>
