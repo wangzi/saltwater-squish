@@ -7866,3 +7866,38 @@ button.film-play-badge {
     padding-inline: 8px;
   }
 }
+
+.cart-emoji-button {
+  position: relative;
+  display: inline-grid;
+  min-width: 48px;
+  height: 48px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  transition: transform 160ms ease;
+}
+
+.cart-emoji-button:hover {
+  transform: scale(1.08);
+}
+
+.cart-emoji {
+  font-size: 36px;
+  line-height: 1;
+}
+
+.cart-emoji-button strong {
+  position: absolute;
+  top: 45%;
+  left: 46%;
+  color: #2f3a40;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1;
+  -webkit-text-stroke: 4px #fffaf2;
+  paint-order: stroke fill;
+  transform: translate(-50%, -50%);
+}

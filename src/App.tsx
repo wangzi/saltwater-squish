@@ -17,7 +17,6 @@ import {
   RotateCcw,
   Shell,
   ShoppingBag,
-  ShoppingCart,
   ShieldCheck,
   Sparkles,
   Trash2,
@@ -3340,14 +3339,13 @@ function App() {
           </button>
           <button
             aria-label={`Open cart, ${cartCount} item${cartCount === 1 ? '' : 's'}`}
-            className="cart-button"
+            className="cart-emoji-button"
             onClick={() => setCartOpen(true)}
             ref={cartButtonRef}
             title="Open cart"
             type="button"
           >
-            <ShoppingCart size={18} />
-            <span>Cart</span>
+            <span aria-hidden="true" className="cart-emoji">🛒</span>
             <strong>{cartCount}</strong>
           </button>
         </div>
